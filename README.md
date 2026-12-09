@@ -39,11 +39,11 @@ El proyecto se divide en tres partes:
 Se probó cada endpoint con Postman, revisando tanto los casos exitosos como los errores
 (IDs duplicados y recursos inexistentes).
 
-- **Productos:**
-  ![Pruebas Productos](assets/Captura_2.png)
-- **Pedidos:**
-  ![Pruebas Pedidos](assets/Captura_3.png)
-
+  ![Prueba1](assets/Captura_1.png)
+  ![Prueba2](assets/Captura_2.png)
+  ![Prueba3](assets/Captura_3.png)
+  ![Prueba4](assets/Captura_4.png)
+  ![Prueba5](assets/Captura_5.png)
 ---
 
 ## Cómo ejecutarlo
